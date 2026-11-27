@@ -42,6 +42,14 @@
     }
   },
   "stable_s": 5,
+  "ends": {
+    "narrow": {
+      "wheel_feed": "isolated_stable"
+    },
+    "wide": {
+      "wheel_feed": "independent"
+    }
+  },
   "wire_fields": {
     "session": "单号 车轮 类型",
     "couple": "单号 接合号 转接头 状态",

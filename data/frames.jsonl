@@ -15,7 +15,9 @@
 {"arrival":15,"received":14,"captured":14,"source":"right","type":"wheel","args":["C21",35]}
 {"arrival":16,"received":14,"captured":10,"source":"left","type":"wheel","args":["C11",43]}
 {"arrival":17,"received":15,"captured":15,"source":"left","type":"valve","args":["A1","closed"]}
-{"arrival":18,"received":16,"captured":16,"source":"left","type":"couple","args":["A1","C11","narrow","released"]}
-{"arrival":19,"received":17,"captured":17,"source":"left","type":"hose","args":["left",2]}
-{"arrival":20,"received":19,"captured":19,"source":"tank1","type":"tank","args":[62]}
-{"arrival":21,"received":20,"captured":20,"source":"desk","type":"ask","args":["A1"]}
+{"arrival":18,"received":16,"captured":16,"source":"left","type":"wheel","args":["C11",41]}
+{"arrival":19,"received":18,"captured":18,"source":"left","type":"wheel","args":["C11",41]}
+{"arrival":20,"received":20,"captured":20,"source":"left","type":"couple","args":["A1","C11","narrow","released"]}
+{"arrival":21,"received":21,"captured":21,"source":"left","type":"hose","args":["left",2]}
+{"arrival":22,"received":22,"captured":22,"source":"tank1","type":"tank","args":[62]}
+{"arrival":23,"received":24,"captured":24,"source":"desk","type":"ask","args":["A1"]}

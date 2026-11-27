@@ -11,7 +11,7 @@ class DeviceArchiveTest(unittest.TestCase):
     def test_envelopes_and_payload_widths(self):
         profile = load_profile()
         frames = list(read_frames())
-        self.assertEqual(len(frames), 21)
+        self.assertEqual(len(frames), 23)
         self.assertEqual(set(profile["wire_fields"]), {f["type"] for f in frames})
         self.assertEqual([f["arrival"] for f in frames], list(range(1, len(frames) + 1)))
         self.assertEqual([f["received"] for f in frames], sorted(f["received"] for f in frames))
@@ -38,7 +38,7 @@ class DeviceArchiveTest(unittest.TestCase):
         self.assertEqual([
             (frames[i]["source"], frames[i]["type"], frames[i]["args"][0]) for i in indices
         ], [('left', 'link', 'offline'), ('ops', 'stop', 'A1'), ('left', 'hose', 'left'), ('desk', 'switch', 'A1'), ('left', 'wheel', 'C11')])
-        indices = [14, 16, 17, 18, 20]
+        indices = [14, 16, 17, 20, 21]
         self.assertEqual([
             (frames[i]["source"], frames[i]["type"], frames[i]["args"][0]) for i in indices
-        ], [('right', 'wheel', 'C21'), ('left', 'valve', 'A1'), ('left', 'couple', 'A1'), ('left', 'hose', 'left'), ('desk', 'ask', 'A1')])
+        ], [('right', 'wheel', 'C21'), ('left', 'valve', 'A1'), ('left', 'wheel', 'C11'), ('left', 'hose', 'left'), ('tank1', 'tank', 62)])
