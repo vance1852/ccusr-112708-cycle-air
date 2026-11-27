@@ -1,0 +1,57 @@
+{
+  "airbox": {
+    "unit": "buffer",
+    "capacity": 130,
+    "minimum": 32,
+    "flow_budget": 10
+  },
+  "outlets": {
+    "left": {
+      "profiles": [
+        "road",
+        "city"
+      ],
+      "sensors": [
+        "stem1",
+        "hose1"
+      ]
+    },
+    "right": {
+      "profiles": [
+        "city",
+        "cargo"
+      ],
+      "sensors": [
+        "stem2",
+        "hose2"
+      ]
+    }
+  },
+  "type_profiles": {
+    "road": {
+      "min": 47,
+      "max": 57
+    },
+    "city": {
+      "min": 30,
+      "max": 44
+    },
+    "cargo": {
+      "min": 39,
+      "max": 50
+    }
+  },
+  "stable_s": 5,
+  "wire_fields": {
+    "session": "单号 车轮 类型",
+    "couple": "单号 接合号 转接头 状态",
+    "wheel": "接合号 轮端压力",
+    "hose": "气路 压力",
+    "tank": "实测储压",
+    "valve": "单号 状态",
+    "switch": "单号 转出口",
+    "link": "连接态",
+    "stop": "单号",
+    "ask": "单号"
+  }
+}
